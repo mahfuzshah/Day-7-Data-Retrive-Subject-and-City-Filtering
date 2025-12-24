@@ -1,0 +1,47 @@
+<div class="container">
+  {% extends 'base.html' %}
+  {% block body %}
+    <h1>A Student Table</h1>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Contact</th>
+        <th>City</th>
+        <th>Department</th>
+        <th>Email</th>
+      </tr>
+      {% for data in students %}
+        <tr>
+          <td>{{ data.Name }}</td>
+          <td>{{ data.Age }}</td>
+          <td>{{ data.Contact }}</td>
+          <td>{{ data.City }}</td>
+          <td>{{ data.Department }}</td>
+          <td>{{ data.Email }}</td>
+        </tr>
+      {% endfor %}
+    </table>
+    <br /><br />
+
+    <h1>A Teacher Table</h1>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Subject</th>
+        <th>District</th>
+        <th>Joining Date</th>
+        <th>Email</th>
+      </tr>
+      {% for data in teachers %}
+        <tr>
+          <td>{{ data.Name }}</td>
+          <td>{{ data.Subject }}</td>
+          <td>{{ data.District }}</td>
+          <td>{{ data.JoiningDate }}</td>
+          <td>{{ data.Email }}</td>
+        </tr>
+      {% endfor %}
+    </table>
+  {% endblock %}
+</div>
